@@ -1,0 +1,41 @@
+digraph G {
+    graph [rankdir=TB, bgcolor="white", pad=0.2, nodesep=0.25, ranksep=0.35];
+    node [shape=box, style="rounded,filled", fontname="Times New Roman", fontsize=11, color="#2F5597", fillcolor="#EAF2F8", margin="0.12,0.08"];
+    edge [fontname="Times New Roman", fontsize=9, color="#555555"];
+    
+    start [label="Начало", shape=oval, fillcolor="#E2F0D9", color="#548235"];
+    end [label="Завершение", shape=oval, fillcolor="#FCE4D6", color="#C65911"];
+    
+    // Шаги алгоритма TDD с раскрытым TODO A1 под твою работу
+    n1 [label="Прочитать правило и существующий код"];
+    
+    // Раскрытый TODO A1: конкретные проверки границ для BonusCalculator
+    n2a [label="Проверить отрицательные значения параметров\n(salary < 0, kpiPercent < 0)", 
+          fillcolor="#FFF2CC", color="#BF9000"];
+    n2b [label="Проверить граничные значения KPI (79.99 vs 80.00)", 
+          fillcolor="#FFF2CC", color="#BF9000"];
+    n2c [label="Проверить пустые/отсутствующие значения полей", 
+          fillcolor="#FFF2CC", color="#BF9000"];
+    
+    n3 [label="Написать тест"];
+    n4 [label="Тест падает ожидаемо", shape=diamond, fillcolor="#FFF2CC", color="#BF9000"];
+    n5 [label="Исправить минимальный участок реализации"];
+    n6 [label="Запустить весь набор тестов"];
+    n7 [label="Все тесты зелёные", shape=diamond, fillcolor="#FFF2CC", color="#BF9000"];
+    n8 [label="Добавить следующий случай"];
+    
+    // Поток выполнения
+    start -> n1;
+    n1 -> n2a;
+    n2a -> n2b;
+    n2b -> n2c;
+    n2c -> n3;
+    n3 -> n4;
+    n4 -> n5 [label="да"];
+    n4 -> n3 [label="нет"];
+    n5 -> n6;
+    n6 -> n7;
+    n7 -> end [label="да"];
+    n7 -> n8 [label="нет"];
+    n8 -> n3;
+}

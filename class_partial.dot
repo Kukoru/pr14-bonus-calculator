@@ -1,0 +1,12 @@
+digraph C {
+    graph [rankdir=TB, bgcolor="white", pad=0.2, nodesep=0.35, ranksep=0.4];
+    node [shape=record, style="filled", fontname="Times New Roman", fontsize=10, color="#2F5597", fillcolor="#F7FBFF"];
+    edge [fontname="Times New Roman", fontsize=9, color="#555555"];
+    
+    bc [label="{BonusCalculator|+ calculate(EmployeePerformance) double\l- ADDITIONAL_COEFFICIENT double\l}"];
+    ep [label="{EmployeePerformance|- salary double\l- kpiPercent double\l- rating int\l- years int\l+ constructor(EmployeePerformance)\l+ getters\l}"];
+    bct [label="{BonusCalculatorTest|+ boundaryTests()\l+ invalidInputTests()\l+ parameterizedTests()\l- calculator BonusCalculator\l}"];
+    
+    bct -> bc [arrowhead=vee, label="tests"];
+    bc -> ep [arrowhead=vee, label="uses"];
+}
