@@ -15,7 +15,19 @@
 
 ## Структура проекта
 ```bash
-starter_project/ ├── src/main/java/ru/edu/pr11/ │ ├── BonusCalculator.java // Исправленная реализация │ └── EmployeePerformance.java // DTO с полями salary, kpiPercent, rating, years ├── src/test/java/ru/edu/pr11/ │ └── BonusCalculatorTest.java // Тесты: boundary, invalid input, parameterized ├── data/sample.csv // Открытый набор данных из задания ├── pom.xml // Конфигурация Maven, зависимости JUnit 5 ├── run_selfcheck.sh // Скрипт самопроверки ├── activity_fixed.dot // Activity-диаграмма цикла TDD ├── class_partial.dot // Диаграмма классов сервиса ├── DECISIONS.md // Принципиальные решения реализации └── README.md // Этот файл
+starter_project/ 
+├── src/main/java/ru/edu/pr11/ 
+│├── BonusCalculator.java // Исправленная реализация 
+│└── EmployeePerformance.java // DTO с полями salary, kpiPercent, rating, years 
+├── src/test/java/ru/edu/pr11/ 
+│└── BonusCalculatorTest.java // Тесты: boundary, invalid input, parameterized 
+├── data/sample.csv // Открытый набор данных из задания 
+├── pom.xml // Конфигурация Maven, зависимости JUnit 5 
+├── run_selfcheck.sh // Скрипт самопроверки 
+├── activity_fixed.dot // Activity-диаграмма цикла TDD 
+├── class_partial.dot // Диаграмма классов сервиса 
+├── DECISIONS.md // Принципиальные решения реализации 
+└── README.md // Этот файл
 ```
 
 ## Как запустить самопроверку
